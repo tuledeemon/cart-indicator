@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "cartindicator",
+  "version": "1.1.1+26.2",
+  "name": "Cart Indicator",
+  "description": "Shows which blocks can hold a rail and TNT minecart in your predicted bow shot. Highlights follow your bow charge and remain while a fired arrow is flying.",
+  "authors": ["_Umut"],
+  "icon": "assets/cartindicator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.skript.cartindicator.CartIndicatorClient"],
+    "modmenu": ["com.skript.cartindicator.gui.ModMenuIntegration"]
+  },
+  "suggests": { "modmenu": ">=20.0.0" },
+  "mixins": ["cartindicator.mixins.json"],
+  "license": "MIT",
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "fabric-api": ">=0.160.0"
+  }
+}

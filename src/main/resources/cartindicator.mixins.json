@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.skript.cartindicator.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ArrowAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}

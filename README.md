@@ -1,0 +1,3 @@
+When you are shooting a bow this mod highlight the blocks that will explode if you place a rail and cart there see example below ![gameplay example](https://cdn.modrinth.com/data/cached_images/1cdf128a94c11634508852bb5304c814903128b3_0.webp)
+You can customise how far the highlight appear for (so you can do a quantum cart) and the highlight stays until the arrow lands or the cart explodes
+Config below![config](https://cdn.modrinth.com/data/cached_images/be6874c3c497edc1ef01ca6490d23bed3bd9cdb5_0.webp)
